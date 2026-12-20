@@ -1,0 +1,6 @@
+{
+  "name": "Spice Garden",
+  "description": "A contemporary Indian fine-dining restaurant celebrating whole spices, clay-oven craft, and regional recipes in a warm botanical setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
